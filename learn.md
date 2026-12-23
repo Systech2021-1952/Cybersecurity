@@ -19,7 +19,7 @@
 - Linux Unhatched course on Cisco NetAcad: https://www.netacad.com/courses/linux-unhatched
 
 ## Python
-
+- freeCodeCamp's Learn Python - Full Course for Beginners (free): https://www.youtube.com/watch?v=rfscVS0vtbw
 
 
 
