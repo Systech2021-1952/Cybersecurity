@@ -17,3 +17,23 @@
 ### Linux
 - Linux Journey tutorials: https://linuxjourney.com/
 - Linux Unhatched course on Cisco NetAcad: https://www.netacad.com/courses/linux-unhatched
+
+## Python
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
