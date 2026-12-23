@@ -27,7 +27,9 @@
 ## Traffic Analysis
 - Wireshark University: https://www.wireshark.org/#educationalContent
 - Wireshark Tutorial on guru99: https://guru99.com/wireshark-tutorial.html
-
+- TCPdump Tutorial by DanielMiessler: https://danielmiessler.com/study/tcpdump/
+- Suricata IDS/IPS System Tutorial on YouTube: https://youtube.com/watch?v=DZl7mW8OvZg
+- Suricata Quickstart guide: https://docs.suricata.io/en/latest/quickstart.html
 
 
 
