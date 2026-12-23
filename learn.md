@@ -21,6 +21,22 @@
 ## Python
 - freeCodeCamp's Learn Python - Full Course for Beginners (free): https://www.youtube.com/watch?v=rfscVS0vtbw
 - Codecademy's Learn Python Track (free tier covers the basics): https://codecademy.com/learn/learn-python
+- SoloLearn's Python Tutorial: https://sololearn.com/Course/Python/
+- Learn Python the Hard Way: https://learnpythonthehardway.org
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
