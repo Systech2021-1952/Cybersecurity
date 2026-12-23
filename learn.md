@@ -24,7 +24,9 @@
 - SoloLearn's Python Tutorial: https://sololearn.com/Course/Python/
 - Learn Python the Hard Way: https://learnpythonthehardway.org
 
-
+## Traffic Analysis
+- Wireshark University: https://www.wireshark.org/#educationalContent
+- Wireshark Tutorial on guru99: https://guru99.com/wireshark-tutorial.html
 
 
 
